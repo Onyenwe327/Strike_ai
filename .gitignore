@@ -1,0 +1,35 @@
+# Videos - all formats
+videos/
+clips/
+Striking*/
+*.MOV
+*.mov
+*.mp4
+*.zip
+
+# Claude settings
+.claude/
+
+# Data files (large keypoints)
+data/*_keypoints.json
+
+# Keep labels and model
+!data/labels.json
+!data/strike_model*.pkl
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Reports (generated)
+reports/
+
+# MediaPipe model
+*.task
+
+# OS
+.DS_Store
+Thumbs.db
